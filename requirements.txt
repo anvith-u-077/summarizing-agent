@@ -1,0 +1,4 @@
+google-generativeai
+agentops
+python-dotenv
+streamlit
